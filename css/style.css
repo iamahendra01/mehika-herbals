@@ -144,6 +144,25 @@ body{overflow-x:clip}.tb{position:relative}.tb input{width:1px;height:1px;paddin
   font-size: 1rem;
 }
 
+@media (max-width: 768px) {
+  .mh-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .mh-product-card {
+    padding: 8px;
+  }
+
+  .mh-product-card img {
+    height: 150px;
+  }
+
+  .mh-product-card h3 {
+    font-size: 0.9rem;
+  }
+}
+
 .mh-products-cta {
   text-align: center;
   margin-top: 28px;
